@@ -3,6 +3,6 @@ Sur la branche `develop`:
 * In **CMakeLists.txt**, update VERSION project.
 * In **example/basic_cmake_project/CMakeLists.txt**, update find_package arba VERSION.
 * Commit changes with message "vVERSION: Start version VERSION".
-* Do more commits, like [updating submodules versions](wiki/Workflow:-Update-submodule-version).
+* Do more commits, like updating submodules versions.
 * Push `develop` branch.
 * Use `git-flow` to create a release.
