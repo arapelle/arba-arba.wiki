@@ -9,5 +9,6 @@ Sur la branche `develop`:
 * Use `git-flow` to start a release.
 * Push `release/X.Y` branch.
 * Use `git-flow` to finish release (delete branch).
-* Push main branch.
+* Push `main` branch.
 * Push `release-X.Y` tag.
+* Go back to `develop` branch
