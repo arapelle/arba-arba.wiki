@@ -5,4 +5,6 @@ Sur la branche `develop`:
 * Commit changes with message "vVERSION: Start version VERSION".
 * Do more commits, like [updating submodules versions](https://github.com/arapelle/arba/wiki/Workflow:-Update-submodule-version).
 * Push `develop` branch.
+* Push `release/X.Y` branch.
 * Use `git-flow` to create a release.
+* Push `release-X.Y` tag.
