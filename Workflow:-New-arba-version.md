@@ -6,6 +6,7 @@ Sur la branche `develop`:
 * Do more commits, like [updating submodules versions](https://github.com/arapelle/arba/wiki/Workflow:-Update-submodule-version).
 * Update README.md.
 * Push `develop` branch.
+* Use `git-flow` to start a release.
 * Push `release/X.Y` branch.
-* Use `git-flow` to create a release.
+* Use `git-flow` to finish release.
 * Push `release-X.Y` tag.
